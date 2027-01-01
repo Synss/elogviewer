@@ -21,14 +21,14 @@ wheels = [
 
 [[package]]
 name = "ansible"
-version = "14.6.0"
+version = "14.7.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "ansible-core" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/86/91/8d1eee9e7c065a60119845c2919d6762dd5b734d784ac8be1180fa5c506a/ansible-14.6.0.tar.gz", hash = "sha256:47cd013f4b6462f15b65485d09b713ae64697036733078f0623f636a94f5df45", size = 53253957, upload-time = "2026-11-04T20:12:16.828Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/0f/4b/6c90b420994bacbeadc5daca69ab6e77ca690a721065462e54f4b71709fe/ansible-14.7.0.tar.gz", hash = "sha256:453140c26ff1707185cf1ee10c568c3ef6deb84a0d76b4a06c8b31a156f38ce7", size = 53331996, upload-time = "2026-12-01T21:51:27.478Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/b0/c0/75a74f279e36569fc11626c3b7a5628dfc249c7115dc85f5c950882f46a2/ansible-14.6.0-py3-none-any.whl", hash = "sha256:a9d06a68d73a06eb4651ac7ea0c3b0ad18ddffbdb4feb745855dea70e8891e75", size = 53238676, upload-time = "2026-11-04T20:12:10.583Z" },
+    { url = "https://files.pythonhosted.org/packages/9d/ae/733003b61683acb46cf0e3ebab1799051113376eccfd8362837f875e5dec/ansible-14.7.0-py3-none-any.whl", hash = "sha256:aacc4c4d9a92465ee683e8f14a8225b0c92990b4abd0bb6eae289a9f1a236eeb", size = 53246825, upload-time = "2026-12-01T21:51:20.444Z" },
 ]
 
 [[package]]
